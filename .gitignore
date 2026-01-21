@@ -1,0 +1,11 @@
+/.venv/
+/.venv311/
+/.venv313/
+__pycache__/
+*.pyc
+.env
+env.local
+.DS_Store
+/.idea/
+/.vscode/
+

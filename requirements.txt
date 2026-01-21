@@ -1,0 +1,6 @@
+langchain==0.1.20
+langchain-openai
+ddgs
+requests
+python-dotenv
+openai
